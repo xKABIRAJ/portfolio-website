@@ -48,7 +48,7 @@
             transition: width 0.2s ease, height 0.2s ease, background-color 0.2s ease;
         }
 
-        body:has(a:hover, .photo:hover, .close-button:hover) #cursor {
+        body:has(a:hover, button:hover, input:hover, label:hover, .photo:hover, .close-button:hover) #cursor {
             width: 38px;
             height: 38px;
             background-color: rgba(183, 148, 244, 0.15);
@@ -250,6 +250,299 @@
         .edu-meta {
             font-size: 0.9rem;
             color: var(--secondary);
+        }
+
+        /* Projects Section */
+        #projects {
+            min-height: auto;
+            padding-bottom: 4rem;
+        }
+
+        .project-card {
+            background: var(--card-bg);
+            border: 1px solid var(--border);
+            border-radius: 14px;
+            padding: 2rem;
+            transition: border-color 0.3s ease, box-shadow 0.3s ease, background 0.3s ease;
+        }
+
+        .project-card:hover {
+            background: rgba(255, 255, 255, 0.78);
+            border-color: var(--accent-soft);
+            box-shadow: 0 15px 35px rgba(0, 0, 0, 0.05);
+        }
+
+        .project-top {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: space-between;
+            align-items: flex-start;
+            gap: 1.5rem;
+            margin-bottom: 1.5rem;
+        }
+
+        .project-intro {
+            max-width: 680px;
+        }
+
+        .project-eyebrow {
+            font-size: 0.78rem;
+            font-weight: 600;
+            text-transform: uppercase;
+            letter-spacing: 0.14em;
+            color: var(--accent);
+            margin-bottom: 0.45rem;
+            display: inline-block;
+        }
+
+        .project-title {
+            font-family: 'Space Grotesk', sans-serif;
+            font-size: clamp(1.45rem, 2.6vw, 1.9rem);
+            font-weight: 700;
+            line-height: 1.2;
+            color: var(--text);
+            margin-bottom: 0.6rem;
+        }
+
+        .project-desc {
+            font-size: 0.98rem;
+            color: var(--secondary);
+            line-height: 1.6;
+        }
+
+        .project-actions {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 0.75rem;
+            align-items: center;
+        }
+
+        .project-link-btn {
+            display: inline-flex;
+            align-items: center;
+            gap: 0.5rem;
+            padding: 0.65rem 1.1rem;
+            border-radius: 999px;
+            border: 1px solid var(--text);
+            background: var(--text);
+            color: #ffffff;
+            text-decoration: none;
+            font-size: 0.82rem;
+            font-weight: 600;
+            letter-spacing: 0.03em;
+            transition: transform 0.2s ease, background 0.2s ease, border-color 0.2s ease;
+        }
+
+        .project-link-btn:hover {
+            background: var(--accent);
+            border-color: var(--accent);
+            transform: translateY(-2px);
+        }
+
+        .project-link-btn svg {
+            width: 16px;
+            height: 16px;
+            stroke: currentColor;
+        }
+
+        .project-tags {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 0.5rem;
+            margin-bottom: 1.5rem;
+        }
+
+        .project-tag {
+            font-size: 0.76rem;
+            font-weight: 600;
+            color: var(--secondary);
+            background: rgba(23, 18, 18, 0.05);
+            border: 1px solid var(--border);
+            border-radius: 999px;
+            padding: 0.28rem 0.75rem;
+        }
+
+        /* PixelTab Static Interface Showcase */
+        .project-showcase {
+            display: grid;
+            grid-template-columns: 1.15fr 0.85fr;
+            gap: 2rem;
+            align-items: center;
+        }
+
+        .project-card .project-top {
+            margin-bottom: 1.25rem;
+        }
+
+        .pt-ui-preview {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            gap: 0.75rem;
+            padding: 1.25rem;
+            border-radius: 12px;
+            border: 1px solid var(--border);
+            background: #f4f6f4;
+        }
+
+        .pt-popup-mock {
+            width: 100%;
+            max-width: 290px;
+            background: #eef7f3;
+            border: 2px solid #0f172a;
+            box-shadow: 4px 4px 0 #0f172a;
+            padding: 0.65rem;
+            font-family: ui-monospace, "Cascadia Mono", "SFMono-Regular", Menlo, Monaco, Consolas, monospace;
+            display: flex;
+            flex-direction: column;
+            gap: 0.45rem;
+            user-select: none;
+        }
+
+        .pt-popup-head {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            padding: 0.3rem 0.5rem;
+            background: #dcfce7;
+            border: 2px solid #0d9488;
+            box-shadow: 2px 2px 0 #0f172a;
+            font-size: 0.72rem;
+            font-weight: 800;
+            color: #0f766e;
+        }
+
+        .pt-popup-card {
+            background: #ffffff;
+            border: 2px solid #94a3b8;
+            box-shadow: 2px 2px 0 #0f172a;
+            padding: 0.45rem 0.5rem;
+            display: flex;
+            flex-direction: column;
+            gap: 0.35rem;
+        }
+
+        .pt-popup-label {
+            font-size: 0.6rem;
+            font-weight: 800;
+            letter-spacing: 0.08em;
+            color: #475569;
+        }
+
+        .pt-focus-row {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 0.4rem;
+        }
+
+        .pt-focus-time {
+            font-size: 1rem;
+            font-weight: 800;
+            color: #0f766e;
+        }
+
+        .pt-pill-row {
+            display: flex;
+            gap: 0.25rem;
+        }
+
+        .pt-px-chip {
+            border: 1.5px solid #0f172a;
+            background: #ffffff;
+            color: #0f172a;
+            font-size: 0.6rem;
+            font-weight: 700;
+            padding: 0.14rem 0.32rem;
+        }
+
+        .pt-px-chip.active {
+            background: #ccfbf1;
+            color: #0f766e;
+            border-color: #0d9488;
+        }
+
+        .pt-btn-row {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 0.35rem;
+        }
+
+        .pt-px-box {
+            border: 2px solid #0f172a;
+            box-shadow: 2px 2px 0 #0f172a;
+            text-align: center;
+            font-size: 0.62rem;
+            font-weight: 800;
+            padding: 0.28rem 0.3rem;
+            background: #ffffff;
+            color: #0f172a;
+        }
+
+        .pt-px-box.active {
+            background: #ccfbf1;
+            color: #0f766e;
+            border-color: #0d9488;
+        }
+
+        .pt-px-box.primary {
+            background: #10b981;
+            color: #ffffff;
+        }
+
+        .pt-px-box.secondary {
+            background: #fce7f3;
+            color: #831843;
+        }
+
+        .pt-swatch-row {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 0.3rem;
+        }
+
+        .pt-swatch {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 0.22rem;
+            border: 1.5px solid #0f172a;
+            padding: 0.18rem 0.2rem;
+            font-size: 0.56rem;
+            font-weight: 800;
+            background: #ffffff;
+            color: #0f172a;
+        }
+
+        .pt-swatch.active {
+            background: #ccfbf1;
+            border-color: #0d9488;
+        }
+
+        .pt-swatch-dot {
+            width: 7px;
+            height: 7px;
+            border: 1px solid #0f172a;
+        }
+
+        .pt-hud-mock {
+            width: 100%;
+            max-width: 290px;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            padding: 0.32rem 0.55rem;
+            background: #eef7f3;
+            border: 2px solid #0d9488;
+            box-shadow: 3px 3px 0 #0f172a;
+            font-family: ui-monospace, "Cascadia Mono", "SFMono-Regular", Menlo, Monaco, Consolas, monospace;
+            font-size: 0.62rem;
+            font-weight: 800;
+            color: #0f172a;
+        }
+
+        .pt-hud-mock span strong {
+            color: #0f766e;
         }
 
         /* Visuals / Gallery Section */
@@ -473,6 +766,8 @@
             nav { width: 92%; gap: 1rem; padding: 0.7rem 1.2rem; justify-content: center; }
             nav a { font-size: 0.7rem; }
             h2 { font-size: 2.2rem; margin-bottom: 2rem; }
+            .project-card { padding: 1.25rem; }
+            .project-showcase { grid-template-columns: 1fr; }
             #visuals .gallery { grid-template-columns: 1fr; grid-auto-rows: 280px; }
             .photo { grid-column: span 1 !important; filter: grayscale(0%); }
             .photo-overlay { opacity: 1; }
@@ -487,6 +782,7 @@
     <nav>
         <a href="#home" class="active">Intro</a>
         <a href="#education">Education</a>
+        <a href="#projects">Projects</a>
         <a href="#visuals">Visuals</a>
         <a href="#contact">Contact</a>
     </nav>
@@ -532,6 +828,95 @@
                 <div>
                     <p class="edu-degree">Bachelor of Engineering</p>
                     <p class="edu-meta">Zhengzhou, China</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ================= PROJECTS ================= -->
+    <section id="projects">
+        <h2>PROJECTS</h2>
+        <div class="project-card">
+            <div class="project-showcase">
+                <div>
+                    <div class="project-top">
+                        <div class="project-intro">
+                            <span class="project-eyebrow">Chrome Extension • Manifest V3</span>
+                            <h3 class="project-title">PixelTab — Tab Organizer &amp; Timer</h3>
+                            <p class="project-desc">
+                                A lightweight, 100% local Chrome extension that organizes cluttered browser tabs by domain or category, removes duplicates, tracks active tab time, and runs a Focus Mode timer inside a retro 8-bit pixel HUD.
+                            </p>
+                        </div>
+                    </div>
+
+                    <div class="project-tags">
+                        <span class="project-tag">Manifest V3</span>
+                        <span class="project-tag">Domain &amp; Category Grouping</span>
+                        <span class="project-tag">Duplicate Remover</span>
+                        <span class="project-tag">Focus Mode Timer</span>
+                        <span class="project-tag">Shadow DOM HUD</span>
+                        <span class="project-tag">100% Local Storage</span>
+                    </div>
+
+                    <div class="project-actions">
+                        <a class="project-link-btn" href="https://github.com/xKABIRAJ/pixeltab" target="_blank" rel="noopener noreferrer">
+                            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"></path></svg>
+                            <span>GitHub Repository</span>
+                        </a>
+                    </div>
+                </div>
+
+                <div class="pt-ui-preview" aria-label="PixelTab Chrome Extension interface preview">
+                    <div class="pt-popup-mock">
+                        <div class="pt-popup-head">
+                            <span>PIXELTAB</span>
+                            <span>v1.0</span>
+                        </div>
+
+                        <div class="pt-popup-card">
+                            <div class="pt-popup-label">FOCUS MODE TIMER</div>
+                            <div class="pt-focus-row">
+                                <span class="pt-focus-time">25:00</span>
+                                <div class="pt-pill-row">
+                                    <span class="pt-px-chip">15m</span>
+                                    <span class="pt-px-chip active">25m</span>
+                                    <span class="pt-px-chip">45m</span>
+                                </div>
+                            </div>
+                            <div class="pt-btn-row">
+                                <span class="pt-px-box primary">START FOCUS</span>
+                                <span class="pt-px-box">RESET</span>
+                            </div>
+                        </div>
+
+                        <div class="pt-popup-card">
+                            <div class="pt-popup-label">TAB ORGANIZER</div>
+                            <div class="pt-btn-row">
+                                <span class="pt-px-box active">DOMAIN</span>
+                                <span class="pt-px-box">CATEGORY</span>
+                            </div>
+                            <div class="pt-btn-row">
+                                <span class="pt-px-box primary">GROUP TABS</span>
+                                <span class="pt-px-box secondary">DEDUPE</span>
+                            </div>
+                        </div>
+
+                        <div class="pt-popup-card">
+                            <div class="pt-popup-label">TAB HUD &amp; THEME</div>
+                            <div class="pt-swatch-row">
+                                <span class="pt-swatch active"><span class="pt-swatch-dot" style="background:#10b981;"></span>MINT</span>
+                                <span class="pt-swatch"><span class="pt-swatch-dot" style="background:#0284c7;"></span>SKY</span>
+                                <span class="pt-swatch"><span class="pt-swatch-dot" style="background:#db2777;"></span>PINK</span>
+                                <span class="pt-swatch"><span class="pt-swatch-dot" style="background:#7c3aed;"></span>BERRY</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="pt-hud-mock">
+                        <span><strong>NOW</strong> 02:14</span>
+                        <span><strong>TOT</strong> 48:10</span>
+                        <span><strong>FOCUS</strong> 25:00</span>
+                    </div>
                 </div>
             </div>
         </div>
@@ -592,15 +977,16 @@
             <h3 class="gallery-heading">Captured Moments</h3>
             <div class="gallery">
                 <div class="photo"
-                     data-full-src="img/captured-moments/Shenzhen_Travel.jpg"
+                     data-full-src="visuals/Shenzhen__Travel.jpg"
                      data-place="Shenzhen, China"
                      data-caption="A travel moment in Shenzhen.">
-                    <img src="img/captured-moments/Shenzhen__Travel.jpg" alt="Travel scene in Shenzhen">
+                    <img src="visuals/Shenzhen__Travel.jpg" alt="Travel scene in Shenzhen">
                     <div class="photo-overlay">
                         <span class="photo-place">📍 Shenzhen, China</span>
-                        <p class="photo-caption">A travel moment in Shenzhen..</p>
+                        <p class="photo-caption">A travel moment in Shenzhen.</p>
                     </div>
                 </div>
+
                 <div class="photo"
                      data-full-src="img/captured-moments/IMG_2112.jpg"
                      data-place="Captured Moments"
@@ -611,7 +997,6 @@
                         <p class="photo-caption">A traditional temple framed by the mountains.</p>
                     </div>
                 </div>
-   
 
                 <div class="photo"
                      data-full-src="img/captured-moments/IMG_2121.jpg"
