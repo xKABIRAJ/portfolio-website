@@ -266,6 +266,10 @@
             transition: border-color 0.3s ease, box-shadow 0.3s ease, background 0.3s ease;
         }
 
+        .project-card + .project-card {
+            margin-top: 2rem;
+        }
+
         .project-card:hover {
             background: rgba(255, 255, 255, 0.78);
             border-color: var(--accent-soft);
@@ -543,6 +547,177 @@
 
         .pt-hud-mock span strong {
             color: #0f766e;
+        }
+
+        /* Companion Static Interface Showcase */
+        .cp-ui-preview {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            gap: 0.75rem;
+            padding: 1.25rem;
+            border-radius: 12px;
+            border: 1px solid var(--border);
+            background: #f6efe4;
+        }
+
+        .cp-popup-mock {
+            width: 100%;
+            max-width: 290px;
+            background: #F4E6CC;
+            border: 2px solid #23192D;
+            box-shadow: 4px 4px 0 #23192D;
+            padding: 0.65rem;
+            font-family: ui-monospace, "Cascadia Mono", "SFMono-Regular", Menlo, Monaco, Consolas, monospace;
+            display: flex;
+            flex-direction: column;
+            gap: 0.45rem;
+            user-select: none;
+        }
+
+        .cp-popup-head {
+            display: flex;
+            align-items: center;
+            gap: 0.5rem;
+            padding: 0.4rem 0.5rem;
+            background: #FFFDF7;
+            border: 2px solid #23192D;
+            box-shadow: 2px 2px 0 #23192D;
+        }
+
+        .cp-mascot-badge {
+            width: 30px;
+            height: 30px;
+            background: #FFCA3A;
+            border: 2px solid #23192D;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            flex-shrink: 0;
+        }
+
+        .cp-mascot-badge svg {
+            width: 24px;
+            height: 24px;
+            shape-rendering: crispEdges;
+        }
+
+        .cp-head-copy {
+            flex: 1;
+            min-width: 0;
+        }
+
+        .cp-head-title {
+            font-size: 0.7rem;
+            font-weight: 800;
+            color: #23192D;
+            letter-spacing: 0.04em;
+            line-height: 1.1;
+        }
+
+        .cp-head-sub {
+            font-size: 0.54rem;
+            font-weight: 700;
+            color: #6B5B7B;
+        }
+
+        .cp-toggle-pill {
+            font-size: 0.52rem;
+            font-weight: 800;
+            padding: 0.14rem 0.35rem;
+            background: #4EA8DE;
+            color: #ffffff;
+            border: 1.5px solid #23192D;
+        }
+
+        .cp-popup-card {
+            background: #FFF8E7;
+            border: 2px solid #23192D;
+            box-shadow: 2px 2px 0 #23192D;
+            padding: 0.45rem 0.5rem;
+            display: flex;
+            flex-direction: column;
+            gap: 0.35rem;
+        }
+
+        .cp-card-head {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 0.4rem;
+        }
+
+        .cp-card-label {
+            font-size: 0.58rem;
+            font-weight: 800;
+            letter-spacing: 0.06em;
+            color: #23192D;
+        }
+
+        .cp-timer-pill {
+            font-size: 0.56rem;
+            font-weight: 800;
+            padding: 0.08rem 0.3rem;
+            background: #FFCA3A;
+            color: #23192D;
+            border: 1.5px solid #23192D;
+        }
+
+        .cp-coral-btn {
+            border: 2px solid #23192D;
+            box-shadow: 2px 2px 0 #23192D;
+            background: #FF5E5B;
+            color: #ffffff;
+            text-align: center;
+            font-size: 0.6rem;
+            font-weight: 800;
+            padding: 0.28rem 0.4rem;
+        }
+
+        .cp-pill-row {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 0.3rem;
+        }
+
+        .cp-mini-pill {
+            border: 1.5px solid #23192D;
+            background: #ffffff;
+            color: #23192D;
+            text-align: center;
+            font-size: 0.56rem;
+            font-weight: 800;
+            padding: 0.16rem 0.2rem;
+        }
+
+        .cp-mini-pill.active {
+            background: #FFCA3A;
+        }
+
+        .cp-two-col {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 0.35rem;
+        }
+
+        .cp-hud-mock {
+            width: 100%;
+            max-width: 290px;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            padding: 0.32rem 0.55rem;
+            background: #FFF8E7;
+            border: 2px solid #23192D;
+            box-shadow: 3px 3px 0 #23192D;
+            font-family: ui-monospace, "Cascadia Mono", "SFMono-Regular", Menlo, Monaco, Consolas, monospace;
+            font-size: 0.6rem;
+            font-weight: 800;
+            color: #23192D;
+        }
+
+        .cp-hud-mock span strong {
+            color: #FF5E5B;
         }
 
         /* Visuals / Gallery Section */
@@ -844,7 +1019,7 @@
                             <span class="project-eyebrow">Chrome Extension • Manifest V3</span>
                             <h3 class="project-title">PixelTab — Tab Organizer &amp; Timer</h3>
                             <p class="project-desc">
-                                A lightweight, 100% local Chrome extension that organizes cluttered browser tabs by domain or category, removes duplicates, tracks active tab time, and runs a Focus Mode timer inside a retro 8-bit pixel HUD.
+                                Groups browser tabs by domain or category, removes duplicates, tracks active tab time, and runs a Focus Mode timer locally.
                             </p>
                         </div>
                     </div>
@@ -916,6 +1091,115 @@
                         <span><strong>NOW</strong> 02:14</span>
                         <span><strong>TOT</strong> 48:10</span>
                         <span><strong>FOCUS</strong> 25:00</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="project-card">
+            <div class="project-showcase">
+                <div>
+                    <div class="project-top">
+                        <div class="project-intro">
+                            <span class="project-eyebrow">Chrome Extension • Manifest V3</span>
+                            <h3 class="project-title">Companion — Voice Dictation &amp; AI Assistant</h3>
+                            <p class="project-desc">
+                                Provides hands-free voice dictation, browser voice commands, live tab audio recording and transcription, instant translation, and screenshot or screen recording.
+                            </p>
+                        </div>
+                    </div>
+
+                    <div class="project-tags">
+                        <span class="project-tag">Manifest V3</span>
+                        <span class="project-tag">Voice Dictation &amp; Commands</span>
+                        <span class="project-tag">Tab Audio Transcription</span>
+                        <span class="project-tag">Live Translation</span>
+                        <span class="project-tag">OpenAI &amp; Gemini</span>
+                        <span class="project-tag">Screenshot &amp; Screen Record</span>
+                    </div>
+
+                    <div class="project-actions">
+                        <a class="project-link-btn" href="https://github.com/xKABIRAJ/Companion-chrome-extension" target="_blank" rel="noopener noreferrer">
+                            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"></path></svg>
+                            <span>GitHub Repository</span>
+                        </a>
+                    </div>
+                </div>
+
+                <div class="cp-ui-preview" aria-label="Companion Chrome Extension interface preview">
+                    <div class="cp-popup-mock">
+                        <div class="cp-popup-head">
+                            <div class="cp-mascot-badge" aria-hidden="true">
+                                <svg viewBox="0 0 32 32" xmlns="http://www.w3.org/2000/svg">
+                                    <rect x="6" y="4" width="4" height="2" fill="#23192D" />
+                                    <rect x="4" y="6" width="2" height="4" fill="#23192D" />
+                                    <rect x="6" y="6" width="4" height="4" fill="#FF5E5B" />
+                                    <rect x="22" y="4" width="4" height="2" fill="#23192D" />
+                                    <rect x="26" y="6" width="2" height="4" fill="#23192D" />
+                                    <rect x="22" y="6" width="4" height="4" fill="#FF5E5B" />
+                                    <rect x="8" y="8" width="16" height="2" fill="#23192D" />
+                                    <rect x="6" y="10" width="2" height="2" fill="#23192D" />
+                                    <rect x="24" y="10" width="2" height="2" fill="#23192D" />
+                                    <rect x="4" y="12" width="2" height="12" fill="#23192D" />
+                                    <rect x="26" y="12" width="2" height="12" fill="#23192D" />
+                                    <rect x="6" y="24" width="2" height="2" fill="#23192D" />
+                                    <rect x="24" y="24" width="2" height="2" fill="#23192D" />
+                                    <rect x="8" y="26" width="16" height="2" fill="#23192D" />
+                                    <rect x="8" y="10" width="16" height="16" fill="#FF5E5B" />
+                                    <rect x="6" y="12" width="2" height="12" fill="#FF5E5B" />
+                                    <rect x="24" y="12" width="2" height="12" fill="#FF5E5B" />
+                                    <rect x="9" y="10" width="14" height="2" fill="#FF8E72" />
+                                    <rect x="8" y="18" width="16" height="6" fill="#FFF8E7" />
+                                    <rect x="10" y="24" width="12" height="2" fill="#FFF8E7" />
+                                    <rect x="9" y="14" width="3" height="4" fill="#23192D" />
+                                    <rect x="9" y="14" width="1.5" height="1.5" fill="#FFFFFF" />
+                                    <rect x="20" y="14" width="3" height="4" fill="#23192D" />
+                                    <rect x="20" y="14" width="1.5" height="1.5" fill="#FFFFFF" />
+                                    <rect x="15" y="19" width="2" height="2" fill="#23192D" />
+                                    <rect x="13" y="22" width="2" height="1" fill="#23192D" />
+                                    <rect x="17" y="22" width="2" height="1" fill="#23192D" />
+                                    <rect x="15" y="23" width="2" height="1" fill="#23192D" />
+                                </svg>
+                            </div>
+                            <div class="cp-head-copy">
+                                <div class="cp-head-title">COMPANION</div>
+                                <div class="cp-head-sub">Ready &amp; all ears!</div>
+                            </div>
+                            <span class="cp-toggle-pill">ON</span>
+                        </div>
+
+                        <div class="cp-popup-card">
+                            <div class="cp-card-head">
+                                <span class="cp-card-label">TAB RECORD &amp; TRANSCRIBE</span>
+                                <span class="cp-timer-pill">00:42</span>
+                            </div>
+                            <div class="cp-coral-btn">START RECORDING TAB</div>
+                            <div class="cp-pill-row">
+                                <span class="cp-mini-pill">.webm</span>
+                                <span class="cp-mini-pill">.txt</span>
+                                <span class="cp-mini-pill">.md</span>
+                            </div>
+                        </div>
+
+                        <div class="cp-popup-card">
+                            <div class="cp-card-head">
+                                <span class="cp-card-label">DICTATION &amp; CAPTURE</span>
+                            </div>
+                            <div class="cp-pill-row">
+                                <span class="cp-mini-pill active">EN</span>
+                                <span class="cp-mini-pill">नेपाली</span>
+                                <span class="cp-mini-pill">中文</span>
+                            </div>
+                            <div class="cp-two-col">
+                                <span class="cp-mini-pill">FULL SHOT</span>
+                                <span class="cp-mini-pill">CROP &amp; REC</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="cp-hud-mock">
+                        <span><strong>PIP</strong> Listening…</span>
+                        <span><strong>AI</strong> OpenAI · Gemini</span>
                     </div>
                 </div>
             </div>
